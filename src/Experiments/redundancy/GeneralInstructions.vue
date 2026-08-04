@@ -65,7 +65,7 @@ export default {
             </p>
 
             <p>
-              3. Vergütung: Für deine Teilnahme erhältst du einen 15-Euro-Gutschein.          
+              3. Vergütung: Für deine Teilnahme erhältst du einen 12-Euro-Amazon-Gutschein         
             </p>
 
             <p>
